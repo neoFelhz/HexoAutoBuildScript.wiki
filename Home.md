@@ -1,5 +1,18 @@
-Welcome to the HexoAutoBuildScript wiki!
+# Hexo 博客自动云端构建脚本
+> 这是中文版本。
 
-> English version to be Continued...
+> This README.md is Chinese version.
 
-欢迎来到 HexoAutoBuildScript 的wiki!
+> 英文版本有待更新。
+
+> Engine version to be continued.
+
+## 这是什么？
+
+通过云端部署 node 和 hexo 框架的方式，实现 hexo 在云端自动生成静态文件和自动发布。
+
+适合自己没有 vps 实现云端生成，又需要随时随地写博客并发布的用户；或者需要在多台不同设备上使用 hexo 写博客，却不想在这些设备上都安装 hexo 的用户。
+
+目前仅支持 DaoCloud 自动部署，以后会逐渐增加对 Travis.CI、Flows.CI、Jekins 等自动部署的支持。
+
+如何使用，具体查看其它 Wiki 内容。
