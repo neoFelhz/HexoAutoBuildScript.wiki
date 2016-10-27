@@ -15,4 +15,4 @@
 
 目前仅支持 DaoCloud 自动部署，以后会逐渐增加对 Travis.CI、Flows.CI、Jekins 等自动部署的支持。
 
-如何使用，具体查看其它 Wiki 内容。
+如何使用，请查看其它 Wiki 内容。
