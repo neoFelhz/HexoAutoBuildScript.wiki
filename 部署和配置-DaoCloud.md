@@ -19,4 +19,4 @@
 
 > 配置完以后，请在页面右上角选中你的分支，先手动构建一个镜像。
 
-以后发布文章就直接使用 `git push` 或者 `git commit` 指令将新的文章推送到你的 Repository 的分支里头。
+以后发布文章就直接使用 `git push` 或者 `git commit` 指令将新的文章推送到你的 Repository 的分支里头，DaoCloud 就会自动在云端安装 Node.js、Hexo 和执行 `hexo clean` `hexo g` `hexo d` 指令。
