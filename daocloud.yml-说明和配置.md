@@ -8,7 +8,8 @@
 image: {手动构建镜像以后的 hexo 镜像拉取地址}
 ```
 
-之前你已经手动用你 push 了的 Hexo 文件夹、Git 有关组件和 node.js 框架构建了一个镜像。这时 DaoCloud 会给你分配一个镜像地址，你可以在镜像仓库里看到，将这个地址填在这里。
+dockerfile 文件已经指定构建了包括 Hexo 基本框架、Git 有关组件和 node.js 框架的镜像，这个镜像是你的部署环境。
+之前你已经手动构建了一个镜像。这时你可以在镜像仓库里看到 DaoCloud 给你分配了一个镜像项目和镜像的地址，将这个地址填在这里。
 
 ```yml
 install:
@@ -16,7 +17,7 @@ install:
  - npm install hexo-deployer-git --save
 ```
 
-接下来是通过调用 `npm install` 指令实现 Hexo 必备组件的安装。
+接下来是通过调用 `npm install` 指令实现 Hexo 必备的依赖组件的安装。
 
 > 当你需要在你的 Hexo 里安装别的插件时，请把相关的 `npm install` 指令添加到后头。
 
