@@ -18,7 +18,7 @@
 > Windows 不允许创建名字以 **.** 开头的文件夹，这时请使用 Git Bash 的 `mkdir .daocloud` 指令创建该文件夹。当然 Unix 系的系统无此问题。
 > 有一个技巧就是，你可以直接先生成 .daocloud 文件夹，然后直接把 SSH 密钥对直接生成在 .daocloud 文件夹下。
 
-- 把文件名为 id_rsa 的私钥放在 .daocloud 文件夹下。
+- 把文件名为 id_rsa 的私钥和文件名为 ssh_config 的配置文件放在 .daocloud 文件夹下。
 - 记住用`ssh -t`指令测试一下你的 SSH 是否配置成功、可以正常连接你的 Repository 。
 
 # 使用其它方式 Deploy
