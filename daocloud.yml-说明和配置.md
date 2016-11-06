@@ -40,12 +40,16 @@ before_script:
 - 启动 DaoCloud 的 SSH-Agent 并添加私钥。
 - 删除 DaoCloud 的工作目录防止私钥泄露。
 
+> **如果你不用 Git 进行 Deploy，请把这一部分指令注释掉或者删除掉。**
+
 ```yml
  - git config --global user.name "{你的用户名}"
  - git config --global user.email "{你的密码}"
 ```
 
 这个是配置你的 git ，以便让 DaoCloud 可以通过 Git 的形式 Deploy 你的文章。
+
+> **如果你不用 Git 进行 Deploy，请把这一部分指令注释掉或者删除掉。**
 
 ```yml
 script:
